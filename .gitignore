@@ -1,0 +1,9 @@
+# 项目级
+.idea/
+.venv/
+
+# 忽略 namespaces 目录
+namespaces/
+
+# 忽略所有 config.json
+config.json
